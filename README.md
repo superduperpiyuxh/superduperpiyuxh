@@ -1,11 +1,5 @@
 <h1 align="center">Hi there 👋</h1>
 
-<p align="center">
-  <a href="https://github.com/superduperpiyuxh">
-    <img src="https://github.com/superduperpiyuxh/superduperpiyuxh/raw/main/wave.svg" width="30px"/>
-  </a>
-</p>
-
 <h3 align="center">Backend Engineer | Go + Security | Building AI-powered tools</h3>
 
 <p align="center">
